@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1562" height="768" viewBox="0 0 1562 768" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" xml:lang="en">
+  <title>training stages — English version</title>
+  <desc>training stages — English version</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#758397"/></marker>
+    <marker id="arrow-dark" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#303a48"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#345f9f"/></marker>
+    <marker id="arrow-yellow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#b98a1e"/></marker>
+    <marker id="arrow-teal" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#287e78"/></marker>
+    <marker id="arrow-purple" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#8967ae"/></marker>
+    <g id="rollout-row">
+      <rect width="60" height="36" rx="6" fill="#c7d9f0"/><rect x="100" width="60" height="36" rx="6" fill="#8fb3e0"/><rect x="200" width="60" height="36" rx="6" fill="#a9c8ea"/><rect x="300" width="60" height="36" rx="6" fill="#5b8ac8"/>
+    </g>
+    <g id="turn-links" fill="none" stroke="#345f9f" stroke-width="1.5" marker-end="url(#arrow-blue)">
+      <path d="M30 38 V48"/><path d="M130 38 V48"/><path d="M230 38 V48"/><path d="M330 38 V48"/>
+    </g>
+    <g id="mini-row" fill="#eceff3" stroke="#c9d2dd" stroke-width="0.8">
+      <rect width="18" height="8" rx="2"/><rect x="22" width="18" height="8" rx="2"/><rect x="44" width="18" height="8" rx="2"/><rect x="66" width="18" height="8" rx="2"/>
+    </g>
+    <g id="mini-grid">
+      <use xlink:href="#mini-row"/><use xlink:href="#mini-row" y="10"/><use xlink:href="#mini-row" y="20"/><use xlink:href="#mini-row" y="30"/><use xlink:href="#mini-row" y="40"/><use xlink:href="#mini-row" y="50"/><use xlink:href="#mini-row" y="60"/><use xlink:href="#mini-row" y="70"/><use xlink:href="#mini-row" y="80"/>
+    </g>
+    <g id="mini-blue-row" fill="#c7d9f0" stroke="#345f9f" stroke-width="0.8">
+      <rect width="18" height="8" rx="2"/><rect x="22" width="18" height="8" rx="2"/><rect x="44" width="18" height="8" rx="2"/><rect x="66" width="18" height="8" rx="2"/>
+    </g>
+    <g id="mini-blue-grid">
+      <use xlink:href="#mini-blue-row"/><use xlink:href="#mini-blue-row" y="10"/><use xlink:href="#mini-blue-row" y="20"/><use xlink:href="#mini-blue-row" y="30"/><use xlink:href="#mini-blue-row" y="40"/><use xlink:href="#mini-blue-row" y="50"/><use xlink:href="#mini-blue-row" y="60"/><use xlink:href="#mini-blue-row" y="70"/><use xlink:href="#mini-blue-row" y="80"/>
+    </g>
+  </defs>
+  <rect width="1562" height="768" fill="#ffffff"/>
+  <rect x="18" y="14" width="1526" height="54" rx="12" fill="#f3f5f9"/>
+  <text x="36" y="48" font-size="17" font-weight="700" fill="#252d38" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Shared serving contract</text>
+  <g fill="#ffffff" stroke="#cbd5e3" stroke-width="1.3">
+    <rect x="236" y="26" width="168" height="30" rx="8"/><rect x="416" y="26" width="190" height="30" rx="8"/><rect x="618" y="26" width="172" height="30" rx="8"/>
+  </g>
+  <g font-size="14" text-anchor="middle" fill="#334155">
+    <text x="320" y="38" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="12"><tspan>L2 schema with</tspan><tspan x="320" dy="13">abbreviated field names</tspan></text><text x="511" y="46" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="13.323">Integer-index fact references</text><text x="704" y="46" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="13.746">Initial 300 / +100 per turn</text>
+  </g>
+  <text x="1526" y="47" text-anchor="end" font-size="14" font-style="italic" fill="#667287" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Shared and unchanged in both stages</text>
+  <path d="M223 68 V80 M1016 68 V80" fill="none" stroke="#9aa6b7" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="18" y="84" width="410" height="622" rx="14" fill="#ffffff" stroke="#cbd5e5" stroke-width="1.7"/>
+  <rect x="36" y="102" width="72" height="28" rx="6" fill="#345f9f"/>
+  <text x="72" y="121" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Stage 1</text>
+  <text x="122" y="123" font-size="20" font-weight="700" fill="#27313f" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Task alignment</text>
+  <text x="36" y="151" font-size="13" fill="#667287" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Teacher prepares turn-level examples → Student learns</text>
+  <path d="M150 196 H178 L193 211 V251 H150 Z M178 196 V211 H193" fill="#ffffff" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M158 219 H183 M158 227 H183 M158 235 H176" stroke="#c7d1de" stroke-width="1.5"/>
+  <text x="205" y="217" font-size="15" font-weight="700" fill="#334155" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Turn-level L1 fact stream</text>
+  <text x="205" y="238" font-size="12.5" fill="#718096">fact_id · m_layer</text>
+  <path d="M223 253 V280" fill="none" stroke="#758397" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="64" y="284" width="318" height="72" rx="10" fill="#faf7ff" stroke="#8967ae" stroke-width="1.7"/>
+  <text x="223" y="313" text-anchor="middle" font-size="17" font-weight="700" fill="#79599d" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Teacher generates GT per turn</text>
+  <text x="223" y="338" text-anchor="middle" font-size="12" fill="#576477" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Current L1 + prior Teacher L2 → current GT L2</text>
+  <path d="M223 356 V384" fill="none" stroke="#758397" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="36" y="388" width="374" height="128" rx="10" fill="#f7f9fd" stroke="#b6c7dd" stroke-width="1.6"/>
+  <text x="223" y="414" text-anchor="middle" font-size="15" font-weight="700" fill="#334155" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Offline turn-level supervision</text>
+  <text x="223" y="434" text-anchor="middle" font-size="12" fill="#637187" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Generate full trajectories, then train the Student</text>
+  <g fill="#ffffff" stroke="#b6c7dd" stroke-width="1.2">
+    <rect x="50" y="446" width="102" height="28" rx="6"/><rect x="172" y="446" width="102" height="28" rx="6"/><rect x="294" y="446" width="102" height="28" rx="6"/>
+  </g>
+  <g text-anchor="middle" font-size="11.5" fill="#334155">
+    <text x="101" y="465" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="11.194">Turn 0 · GT L2₀</text><text x="223" y="465" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="11.194">Turn 1 · GT L2₁</text><text x="345" y="465" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="9.912">… Turn t · GT L2ₜ</text>
+  </g>
+  <path d="M156 460 H167 M278 460 H289" stroke="#758397" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <text x="223" y="499" text-anchor="middle" font-size="11.5" fill="#637187" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">(L1≤t, prior Teacher L2 / empty L2) → GT L2ₜ</text>
+  <path d="M223 516 V544" fill="none" stroke="#758397" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="88" y="548" width="270" height="80" rx="10" fill="#f5f8fe" stroke="#396bb2" stroke-width="2"/>
+  <text x="223" y="580" text-anchor="middle" font-size="17" font-weight="700" fill="#45699d" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Student learns turn-level labels</text>
+  <text x="223" y="605" text-anchor="middle" font-size="13" fill="#637187">Qwen3.5-4B · LoRA SFT</text>
+  <rect x="450" y="84" width="1094" height="622" rx="14" fill="#ffffff" stroke="#cbd5e5" stroke-width="1.7"/>
+  <rect x="468" y="102" width="72" height="28" rx="6" fill="#287e78"/>
+  <text x="504" y="121" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Stage 2</text>
+  <text x="554" y="123" font-size="20" font-weight="700" fill="#27313f" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Memory RL with credit assignment</text>
+  <text x="468" y="151" font-size="13" fill="#667287" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">GRPO · Columns: candidate trajectories (4 shown) · Rows: turns (9 shown) · Colored boxes mark credit-assignment steps</text>
+  <path d="M358 588 H439 V410 H464" fill="none" stroke="#303a48" stroke-width="1.7" marker-end="url(#arrow-dark)"/>
+  <text x="397" y="577" text-anchor="middle" font-size="8.897" font-weight="700" fill="#303a48" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">SFT weights</text>
+  <path d="M468 364 V449 C468 464 544 464 544 449 V364" fill="#ffffff" stroke="#526173" stroke-width="1.7"/>
+  <ellipse cx="506" cy="364" rx="38" ry="7" fill="#f3f6fa" stroke="#526173" stroke-width="1.7"/>
+  <text x="506" y="417" text-anchor="middle" font-size="15" font-style="italic" fill="#303a48">π_SFT</text>
+  <path d="M548 410 H606" fill="none" stroke="#758397" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="610" y="176" font-size="15" font-weight="700" fill="#263343" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Rollout sampling matrix</text>
+  <g font-size="12" fill="#345f9f" text-anchor="middle">
+    <text x="640" y="197">g=1</text><text x="740" y="197">g=2</text><text x="840" y="197">g=3</text><text x="940" y="197">g=4</text>
+  </g>
+  <g transform="translate(610, 208)">
+    <use xlink:href="#rollout-row"/><use xlink:href="#rollout-row" y="50" opacity="0.85"/><use xlink:href="#rollout-row" y="100"/><use xlink:href="#rollout-row" y="150" opacity="0.8"/><use xlink:href="#rollout-row" y="200"/><use xlink:href="#rollout-row" y="250" opacity="0.9"/><use xlink:href="#rollout-row" y="300"/><use xlink:href="#rollout-row" y="350" opacity="0.85"/><use xlink:href="#rollout-row" y="400"/>
+    <use xlink:href="#turn-links"/><use xlink:href="#turn-links" y="50"/><use xlink:href="#turn-links" y="100"/><use xlink:href="#turn-links" y="150"/><use xlink:href="#turn-links" y="200"/><use xlink:href="#turn-links" y="250"/><use xlink:href="#turn-links" y="300"/><use xlink:href="#turn-links" y="350"/>
+  </g>
+  <g font-size="12" fill="#345f9f" text-anchor="end">
+    <text x="600" y="230">t=1</text><text x="600" y="280">t=2</text><text x="600" y="330">t=3</text><text x="600" y="380">t=4</text><text x="600" y="430">t=5</text><text x="600" y="480">t=6</text><text x="600" y="530">t=7</text><text x="600" y="580">t=8</text><text x="600" y="630">t=9</text>
+  </g>
+  <text x="578" y="318" transform="rotate(-90 578 318)" text-anchor="middle" font-size="12" fill="#345f9f" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Turn (time)</text>
+  <rect x="606" y="604" width="368" height="44" rx="9" fill="none" stroke="#d9a441" stroke-width="2.6"/>
+  <rect x="706" y="354" width="68" height="94" rx="9" fill="none" stroke="#287e78" stroke-width="2.4"/>
+  <path d="M740 396 V406" fill="none" stroke="#287e78" stroke-width="1.6" marker-end="url(#arrow-teal)"/>
+  <rect x="706" y="504" width="168" height="44" rx="9" fill="none" stroke="#8967ae" stroke-width="2.4"/>
+  <path d="M774 526 H805" fill="none" stroke="#8967ae" stroke-width="1.6" stroke-dasharray="3 2" marker-end="url(#arrow-purple)"/>
+  <text x="610" y="674" font-size="12" fill="#536277" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Judge each turn: qₜ / pₜ (per cell)</text>
+  <text x="610" y="692" font-size="12" fill="#536277" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">q_old@t: old L2 rescored on current input</text>
+  <g fill="none" stroke-width="1.6" stroke-dasharray="5 4">
+    <path d="M976 626 C1005 626 998 243 1024 243" stroke="#b98a1e" marker-end="url(#arrow-yellow)"/>
+    <path d="M776 401 C850 401 910 401 964 401 C994 401 994 371 1024 371" stroke="#287e78" marker-end="url(#arrow-teal)"/>
+    <path d="M878 526 C892 526 878 551 900 551 C924 551 950 551 974 551 C1006 551 992 499 1024 499" stroke="#8967ae" marker-end="url(#arrow-purple)"/>
+  </g>
+  <rect x="1026" y="188" width="500" height="110" rx="9" fill="#fdf6e3" stroke="#d9a441" stroke-width="1.8"/>
+  <text x="1046" y="218" font-size="15.5" font-weight="700" fill="#8a6410" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">① base: trajectory-level advantage</text>
+  <text x="1046" y="246" font-size="13.5" fill="#303a48">base = z(q_T) − z(p_T)</text>
+  <text x="1046" y="269" font-size="12" fill="#718096" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif"><tspan>Robust z: exclude empty L2 states from mean/std</tspan><tspan x="1046" dy="18">Yellow: final state of each candidate</tspan></text>
+  <g transform="translate(1426, 200)">
+    <use xlink:href="#mini-grid"/>
+    <g fill="#fdf6e3" stroke="#d9a441" stroke-width="1.4"><rect y="80" width="18" height="8" rx="2"/><rect x="22" y="80" width="18" height="8" rx="2"/><rect x="44" y="80" width="18" height="8" rx="2"/><rect x="66" y="80" width="18" height="8" rx="2"/></g>
+  </g>
+  <rect x="1026" y="316" width="500" height="110" rx="9" fill="#eef7f4" stroke="#66aaa3" stroke-width="1.8"/>
+  <text x="1046" y="345" font-size="15.5" font-weight="700" fill="#287e78" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">② Δqₜ / Δpₜ: turn-level differences</text>
+  <text x="1046" y="368" font-size="13.5" fill="#303a48" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Δqₜ = qₜ − q_old@t (same-input CF)</text>
+  <text x="1046" y="387" font-size="13.5" fill="#303a48">Δpₜ = pₜ − pₜ₋₁</text>
+  <text x="1046" y="410" font-size="12" fill="#718096" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Green: adjacent turns of the same candidate</text>
+  <g transform="translate(1426, 328)">
+    <use xlink:href="#mini-grid"/>
+    <g fill="#cfe6e2" stroke="#287e78" stroke-width="1.4"><rect x="22" y="30" width="18" height="8" rx="2"/><rect x="22" y="40" width="18" height="8" rx="2"/></g>
+  </g>
+  <rect x="1026" y="444" width="500" height="110" rx="9" fill="#f5f1fb" stroke="#cbb6e0" stroke-width="1.8"/>
+  <text x="1046" y="474" font-size="15.5" font-weight="700" fill="#79599d" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">③ z(Δ): within-turn group normalization</text>
+  <text x="1046" y="498" font-size="13.5" fill="#303a48" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif"><tspan>z_G(Δ): normalize candidates at the same turn</tspan><tspan x="1046" dy="19">Set to 0 when std ≤ floor</tspan></text>
+  <text x="1046" y="541" font-size="12" fill="#718096" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Purple: compare candidates at the same turn</text>
+  <g transform="translate(1426, 456)">
+    <use xlink:href="#mini-grid"/>
+    <g fill="#e6dcf2" stroke="#8967ae" stroke-width="1.4"><rect x="22" y="60" width="18" height="8" rx="2"/><rect x="44" y="60" width="18" height="8" rx="2"/></g>
+  </g>
+  <rect x="1026" y="572" width="500" height="110" rx="9" fill="#eff5fd" stroke="#aac1df" stroke-width="1.8"/>
+  <text x="1046" y="602" font-size="15.5" font-weight="700" fill="#345f9f" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">④ Combine and assign Aₜ</text>
+  <text x="1046" y="630" font-size="13.5" fill="#303a48">Aₜ = base + γq·z(Δqₜ) − γp·z(Δpₜ)</text>
+  <text x="1046" y="651" font-size="12" fill="#718096" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">γₚ curriculum: 0.27→1.0 · assign to each cell</text>
+  <text x="1046" y="669" font-size="12" fill="#718096" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Span credit: turn → individual L2 object / dimension</text>
+  <use xlink:href="#mini-blue-grid" x="1426" y="584"/>
+  <g fill="none" stroke="#758397" stroke-width="1.5" marker-end="url(#arrow)">
+    <path d="M1276 299 V312"/><path d="M1276 427 V440"/><path d="M1276 555 V568"/>
+  </g>
+  <path d="M1026 695 H506 V470" fill="none" stroke="#303a48" stroke-width="1.6" marker-end="url(#arrow-dark)"/>
+  <text x="1050" y="697" font-size="11.5" font-weight="700" fill="#287e78" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Aₜ → turn-level replay · accumulate gradients · one optimizer step</text>
+  <text transform="rotate(-90 552 570)" x="552" y="570" text-anchor="middle" font-size="11.5" font-weight="700" fill="#303a48" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif">Replay update</text>
+  <rect x="18" y="722" width="1526" height="32" rx="9" fill="#f3f5f9"/>
+  <text x="36" y="743" font-size="13" fill="#475569" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif"><tspan font-weight="700" fill="#27313f">RL training loop</tspan>   No-grad rollout → merge &amp; judge per turn → base / Δ / group z → Aₜ → turn-level replay &amp; gradient accumulation → one optimizer step</text>
+</svg>
