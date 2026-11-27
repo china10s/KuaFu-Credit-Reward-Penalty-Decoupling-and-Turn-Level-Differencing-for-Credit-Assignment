@@ -767,20 +767,6 @@
               >
             </figcaption>
           </figure>
-          <details class="paper-detail">
-            <summary>
-              <span>Reading the error bars</span>
-              <span class="detail-label">Statistical scope ＋</span>
-            </summary>
-            <p>
-              Error bars represent within-bin standard errors where estimated,
-              not uncertainty across independent training seeds. In the supplied
-              v2 figure, +Cur's T=9 reward, quality, and retention use updated
-              point estimates (0.587, 0.751, 0.234); the plotting script sets their
-              error bars to zero without recomputing SEM. A missing bar should
-              therefore not be interpreted as measured zero variance.
-            </p>
-          </details>
           <div class="webshop-heading">
             <div>
               <span class="micro-label">CROSS-DOMAIN GENERALIZATION</span>
@@ -885,52 +871,6 @@
             </figcaption>
           </figure>
         </div>
-        <details class="paper-detail">
-          <summary>
-            <span>Limitations & reproducibility</span
-            ><span class="detail-label"
-              >Evidence boundaries and method details ＋</span
-            >
-          </summary>
-          <ul>
-            <li>
-              Counterfactual scoring applies only to channels with changing L1
-              anchors; an isolated CF on/off ablation under the same setting is
-              still missing.
-            </li>
-            <li>
-              Some structural-compliance dimensions remain below SFT across the
-              RL experiments and require further constraints.
-            </li>
-            <li>
-              Empty trajectories are excluded from baseline mean/variance
-              statistics. Difference axes with std ≤ 0.05 are zeroed to avoid
-              amplifying noise.
-            </li>
-            <li>
-              This synthetic example has eight candidates, four turns, and
-              6→8→10→12 fictional input facts. Scores are computed from object
-              updates, evidence references, dimension checks, and duplicate
-              detection: q=0.6×valid coverage+0.4×valid-object ratio;
-              p=0.6×violation ratio+0.4×identical-object-pair ratio. This
-              teaching rubric is neither the paper's full metrics and weights
-              nor a semantic judge. It contains no empty trajectories and does
-              not simulate empty-group safeguards.
-            </li>
-            <li>
-              Object-level span credit offers finer attribution, but this
-              animation demonstrates turn-level credit assignment only.
-            </li>
-          </ul>
-          <span
-            class="inline-link paper-pending"
-            role="link"
-            aria-disabled="true"
-            title="arXiv link coming soon"
-            >Full method and experimental settings in the paper · arXiv coming
-            soon</span
-          >
-        </details>
       </section>
       <section class="closing wrap">
         <span class="section-kicker">KUA FU · FOLLOW THE SIGNAL</span>
