@@ -138,9 +138,10 @@
         <div class="section-heading">
           <h2>Memory grows.<br /><em>Credit should follow.</em></h2>
           <p>
-            Lifelong user memory is not a one-shot summary. As new facts arrive,
-            the model incrementally updates its existing memory. Each turn may
-            preserve useful information, miss facts, or introduce violations.
+            Lifelong user memory turns noisy, multi-domain implicit behavior
+            into traceable facts and structured memory objects, rather than
+            simply recalling explicit conversations. As new facts arrive, the
+            L2 memory-building policy must continually update what it knows.
           </p>
         </div>
         <div class="problem-grid">
@@ -177,18 +178,61 @@
             ><span class="detail-label">Read the abstract ＋</span>
           </summary>
           <p>
-            KuaFu-Credit decomposes each turn's advantage into a
-            trajectory-level baseline and separate quality and penalty
-            differences. For quality channels whose L1 anchors change, it
-            re-evaluates the old L2 using the current input to isolate the
-            controllable increment. Per-axis normalization aligns signal scales,
-            while a γp curriculum gradually strengthens penalties to mitigate
-            empty-memory collapse. The base method and curriculum variant
-            improve incremental user-memory evaluation over SFT by 1.8 and 3.0
-            percentage points, respectively, and improve both success rate and
-            continuous score on WebShop at two model scales.
+            Understanding users underpins advertising, recommendation, and
+            commercial agents, yet implicit behavior across videos, articles,
+            and conversions is noisy and difficult to reuse. Lifelong user
+            memory refines this behavior stream (L0) into traceable facts (L1),
+            then aggregates them across windows into structured episodic memory
+            objects (L2). Incremental construction is a long-horizon, multi-turn
+            decision problem. A single trajectory-level GRPO reward cannot
+            distinguish each turn's contribution, isolate the effects of
+            inherited memory, or disentangle quality from penalties.
+          </p>
+          <p>
+            KuaFu-Credit decomposes each turn's advantage into a trajectory-level
+            baseline and separate quality and penalty differences. For quality
+            channels with changing L1 anchors, it re-evaluates old L2 on the
+            current input to isolate the update's controllable increment.
+            Per-axis normalization aligns the signal scales, and a γp curriculum
+            gradually strengthens penalties to mitigate empty-memory collapse.
+            Span credit further supports attribution to individual updated
+            memory objects.
+          </p>
+          <p>
+            Experiments start from an SFT-aligned Qwen3.5-4B memory policy and
+            ablate turn-level differencing, axis decoupling, and the penalty
+            curriculum, with ProxMO as an external comparison. The value of
+            credit assignment depends on task length: the base method leads at
+            T=5–7, while the curriculum variant improves key retention on longer
+            tasks and leads across reward, quality, and retention at T=9.
+            Incremental evaluation improves over SFT by 1.8 pp for KuaFu-Credit
+            and 3.0 pp for +Cur; removing axis decoupling instead loses 0.7 pp.
           </p>
         </details>
+        <figure class="paper-figure" id="figure-1">
+          <img
+            src="assets/fig1_kuafu_credit_en_v5.svg"
+            width="1960"
+            height="1440"
+            loading="lazy"
+            alt="Figure 1: existing user-understanding paradigms; the L0-to-L3 lifelong-memory system; and KuaFu-Credit rollouts, separate quality and penalty scoring, turn-level advantages, and policy updates."
+          />
+          <figcaption>
+            <span class="caption-index">FIGURE 1 / LIFELONG MEMORY &amp; CREDIT ASSIGNMENT</span>
+            (a) Traditional search, advertising, and recommendation rely on
+            implicit behavior, while conversational memory targets explicit
+            self-reports and detail retrieval. (b) L0 behavior becomes traceable
+            L1 facts, five-dimensional L2 episodic memory, and a consolidated L3
+            profile for reuse across tasks. The pentagon illustrates memory
+            structure, not radar-chart measurements. (c) One policy samples
+            multiple rollouts; an independent evaluator records CSQ/CSP scores,
+            and KuaFu-Credit assigns turn-level advantages for policy updates.
+            Four rollouts and five turns are illustrative, not the separate
+            eight-candidate, four-turn numerical demo below. Signal colors and
+            ledger labels are schematic, not numerical advantage values.
+            <a href="assets/fig1_kuafu_credit_en_v5.svg" target="_blank" rel="noopener">Open full figure ↗</a>
+          </figcaption>
+        </figure>
       </section>
 
       <section class="method-section" id="method">
@@ -704,22 +748,39 @@
           </div>
           <figure class="paper-figure">
             <img
-              src="assets/ablation_by_turn_segments_en.svg"
+              src="assets/ablation_by_turn_segments_v2_en.svg"
               loading="lazy"
-              alt="Quality, key-information retention, rewards, and penalties for five credit-assignment methods across task-length segments T."
+              alt="Total reward, quality, key retention, key coverage, penalties, and structural consistency for five credit-assignment methods at T=3–9."
             />
             <figcaption>
               <span class="caption-index">DIFFICULTY MATTERS</span>The base
-              method leads at T=5–7; +Cur becomes more useful on longer tasks.
-              Focus on quality and key-information retention, not only total
-              reward.<a
-                href="assets/ablation_by_turn_segments_en.svg"
+              method leads in reward, quality, and key retention at T=5–7.
+              +Cur leads in key retention at T=8–9 and all three at T=9.
+              Six panels compare difficulty-bin means for reward, quality,
+              retention, coverage, penalties, and structural consistency.
+              From T=7, reward alone can obscure information loss; inspect
+              quality, retention, and coverage together.<a
+                href="assets/ablation_by_turn_segments_v2_en.svg"
                 target="_blank"
                 rel="noopener"
                 >Open full figure ↗</a
               >
             </figcaption>
           </figure>
+          <details class="paper-detail">
+            <summary>
+              <span>Reading the error bars</span>
+              <span class="detail-label">Statistical scope ＋</span>
+            </summary>
+            <p>
+              Error bars represent within-bin standard errors where estimated,
+              not uncertainty across independent training seeds. In the supplied
+              v2 figure, +Cur's T=9 reward, quality, and retention use updated
+              point estimates (0.587, 0.751, 0.234); the plotting script sets their
+              error bars to zero without recomputing SEM. A missing bar should
+              therefore not be interpreted as measured zero variance.
+            </p>
+          </details>
           <div class="webshop-heading">
             <div>
               <span class="micro-label">CROSS-DOMAIN GENERALIZATION</span>
@@ -805,8 +866,7 @@
             <small
               >This diagnostic uses pre-z-score differences with base=0 and
               reference Δq−Δp. It does not imply 99.4% accuracy for the final
-              advantage. The paper separately reports 76.7% under the
-              post-normalization definition.</small
+              advantage.</small
             >
           </div>
           <figure class="paper-figure">

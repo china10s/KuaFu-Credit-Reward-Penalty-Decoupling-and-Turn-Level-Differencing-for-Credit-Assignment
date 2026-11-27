@@ -145,8 +145,7 @@
     逐轮差分方向一致率: "Turn-level difference sign agreement",
     "854 个对齐观测中，KuaFu-Credit 有 5 轮方向不一致；GRPO 为 45.1%。":
       "Among 854 aligned observations, KuaFu-Credit has five sign disagreements; GRPO achieves 45.1% agreement.",
-    "此口径使用 z 化前的差分方向，base=0，参照为 Δq−Δp；不能解读为最终优势 99.4% 准确。论文另报 z 化后口径 76.7%。":
-      "This diagnostic uses pre-z-score differences with base=0 and reference Δq−Δp. It does not imply 99.4% accuracy for the final advantage. The paper separately reports 76.7% under the post-normalization definition.",
+
     五种机制的逐轮方向一致性热力图:
       "Turn-level sign-agreement heatmap for five methods",
     "同 step、同 turn 对齐的机制对照。":
